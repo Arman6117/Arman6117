@@ -1470,10 +1470,14 @@
     },
     {
       "date": "2026-12-16",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0
     }
   ],
-  "total": 500,
+  "total": 501,
   "current_streak": 2,
   "longest_streak": 99,
   "best_day": {
